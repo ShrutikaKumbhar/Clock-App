@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <TextView
+        android:id="@+id/ringingText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wake Up!"
+        android:textSize="30sp"
+        android:textColor="#000"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="150dp" />
+
+    <Button
+        android:id="@+id/stopAlarmBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Stop"
+        android:backgroundTint="#FFB6C1"
+        android:textColor="#000"
+        android:textSize="17sp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/ringingText"
+        android:layout_marginTop="50dp" />
+
+</RelativeLayout>

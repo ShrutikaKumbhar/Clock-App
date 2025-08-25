@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.clock">
+
+    <!-- Required permissions -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Clock"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Clock">
+
+        <!-- Main Screen -->
+        <activity android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Alarm Ringing Screen -->
+        <activity android:name=".AlarmRingActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Clock.NoActionBar" />
+
+        <!-- Broadcast Receiver for Alarm Trigger -->
+        <receiver android:name=".AlarmReceiver"
+            android:exported="true" />
+
+        <!-- Optional Activities -->
+        <activity android:name=".WorldClockActivity" />
+        <activity android:name=".StopwatchActivity" />
+        <activity android:name=".TimerActivity" />
+
+    </application>
+</manifest>

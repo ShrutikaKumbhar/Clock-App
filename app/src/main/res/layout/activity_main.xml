@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    tools:context=".MainActivity">
+
+    <!-- Top Title -->
+    <TextView
+        android:id="@+id/alarmTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Alarm"
+        android:textColor="#000000"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true" />
+
+    <!-- Clock Image -->
+    <ImageView
+        android:id="@+id/clockImage"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/clock"
+        app:tint="#FFB6C1"
+        android:layout_below="@id/alarmTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp" />
+
+    <!-- RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/alarmRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/clockImage"
+        android:layout_marginTop="12dp"
+        android:padding="16dp"
+        android:visibility="gone" />
+
+    <!-- No Alarms Text -->
+    <TextView
+        android:id="@+id/noAlarmsText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No alarms"
+        android:textColor="#000"
+        android:textSize="16sp"
+        android:layout_below="@id/clockImage"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+
+
+
+    <!-- Floating Add Button -->
+    <ImageButton
+        android:id="@+id/fab"
+        android:layout_width="62dp"
+        android:layout_height="60dp"
+        android:src="@drawable/plus"
+        android:background="@drawable/round_button"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="80dp"
+        android:contentDescription="Add Alarm"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:padding="12dp" />
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bg_gradient"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+
+        <!-- Alarm -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/addAlarmButton"
+                android:layout_width="50dp"
+                android:layout_height="40dp"
+                android:src="@drawable/alarm"
+                android:background="@android:color/transparent"
+                android:contentDescription="Alarm"
+                app:tint="#FFB6C1"
+                android:scaleType="centerInside"
+                android:adjustViewBounds="true"
+                android:padding="4dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alarm"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- World Clock -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/worldClockButton"
+                android:layout_width="50dp"
+                android:layout_height="40dp"
+                android:src="@drawable/world_clock"
+                android:background="@android:color/transparent"
+                android:contentDescription="World Clock"
+                app:tint="#FFB6C1"
+                android:scaleType="centerInside"
+                android:adjustViewBounds="true"
+                android:padding="4dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="World Clock"
+                android:textStyle="bold"
+                android:textColor="#000"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Stopwatch -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/stopwatchButton"
+                android:layout_width="50dp"
+                android:layout_height="40dp"
+                app:tint="#FFB6C1"
+                android:src="@drawable/stopwatch"
+                android:background="@android:color/transparent"
+                android:contentDescription="Stopwatch"
+                android:scaleType="centerInside"
+                android:adjustViewBounds="true"
+                android:padding="4dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Stopwatch"
+                android:textStyle="bold"
+                android:textColor="#000"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Timer -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/timerButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                app:tint="#FFB6C1"
+                android:src="@drawable/timer"
+                android:background="@android:color/transparent"
+                android:contentDescription="Timer"
+                android:scaleType="centerInside"
+                android:adjustViewBounds="true"
+                android:padding="4dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Timer"
+                android:textStyle="bold"
+                android:textColor="#000"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

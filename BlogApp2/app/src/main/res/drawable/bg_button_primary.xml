@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Glow border layer -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#AA4FACFE" /> <!-- soft neon blue border -->
+            <corners android:radius="32dp"/>
+        </shape>
+    </item>
+
+    <!-- Inner gradient button layer -->
+    <item android:left="6dp" android:top="6dp" android:right="6dp" android:bottom="6dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="45"
+                android:startColor="#56CCF2"
+                android:endColor="#3813C2" />
+            <corners android:radius="28dp"/>
+        </shape>
+    </item>
+
+</layer-list>
